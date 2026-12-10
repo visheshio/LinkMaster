@@ -2,8 +2,10 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div>Navbar</div>
+    <>
+    <nav className='bg-amber-50'></nav>
+    </>
   )
 }
 
-export default Navbar
+export default Navbar 

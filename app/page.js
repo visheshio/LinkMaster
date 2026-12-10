@@ -1,9 +1,12 @@
-import Image from "next/image";
 
 export default function Home() {
   return (
-   <div>
-    
-   </div>
+  <>
+   <main>
+    <section className="bg-amber-800">
+
+    </section>
+   </main>
+  </>
   );
 }
