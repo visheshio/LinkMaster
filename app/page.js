@@ -3,8 +3,7 @@ export default function Home() {
   return (
   <>
    <main>
-    <section className="bg-amber-800">
-
+    <section className="bg-[#d2e823] min-h-screen">
     </section>
    </main>
   </>
