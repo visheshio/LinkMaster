@@ -2,6 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -15,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "LinkMaster",
   description: "This is a LinkMaster where you can put all your social media handles at one place.",
+  icons: {
+    icon: [{ url: "/favicon.png?v=2", type: "image/png", sizes: "32x32" }],
+  },
 };
 
 export default function RootLayout({ children }) {
