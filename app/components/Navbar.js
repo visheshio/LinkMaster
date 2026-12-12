@@ -8,8 +8,8 @@ const Navbar = () => {
     <mask id="lm-cut">
       <rect width="80" height="80" fill="#fff"/>
       <path d="M20 58 L20 24 L40 46 L60 24 L60 58"
-            fill="none" stroke="#000" stroke-width="7"
-            stroke-linecap="round" stroke-linejoin="round"/>
+            fill="none" stroke="#000" strokeWidth="7"
+            strokeLinecap="round" strokeLinejoin="round"/>
       <g fill="#000">
         <circle cx="20" cy="24" r="7.5"/>
         <circle cx="40" cy="46" r="7.5"/>
@@ -20,9 +20,9 @@ const Navbar = () => {
 
   <rect width="80" height="80" rx="22" fill="currentColor" mask="url(#lm-cut)"/>
 
-  <text x="98" y="54" font-family="Inter, 'Helvetica Neue', Arial, sans-serif"
-        font-size="40" letter-spacing="-1" fill="currentColor">
-    <tspan font-weight="800">Link</tspan><tspan font-weight="400">master</tspan>
+  <text x="98" y="54" fontFamily="Inter, 'Helvetica Neue', Arial, sans-serif"
+        fontSize="40" letterSpacing="-1" fill="currentColor">
+    <tspan fontWeight="800">Link</tspan><tspan fontWeight="400">master</tspan>
   </text>
 </svg>
     </nav>
